@@ -49,7 +49,7 @@ body.theme-dark {
   --text-warning:            {{ .dark.amber }};
   --text-success:            {{ .dark.moss }};
   --text-accent:             {{ .dark.amber }};
-  --text-accent-hover:       {{ shade .dark.shades "amber" "400" }};
+  --text-accent-hover:       {{ shade .dark.shades "amber" "300" }};
   --text-highlight-bg:       rgba({{ hex2rgb .dark.amber }}, 0.2);
   --text-selection:          rgba({{ hex2rgb .dark.amber }}, 0.15);
 
@@ -57,13 +57,13 @@ body.theme-dark {
   --interactive-normal:       {{ .dark.bg2 }};
   --interactive-hover:        {{ .dark.bg3 }};
   --interactive-accent:       {{ .dark.amber }};
-  --interactive-accent-hover: {{ shade .dark.shades "amber" "400" }};
+  --interactive-accent-hover: {{ shade .dark.shades "amber" "300" }};
   --interactive-success:      {{ .dark.moss }};
 
   /* Accent */
   --color-accent:   {{ .dark.amber }};
   --color-accent-1: {{ .dark.amber }};
-  --color-accent-2: {{ shade .dark.shades "amber" "400" }};
+  --color-accent-2: {{ shade .dark.shades "amber" "300" }};
 
   /* Scrollbars */
   --scrollbar-bg:              transparent;
@@ -119,9 +119,9 @@ body.theme-dark {
 
   /* Links */
   --link-color:                {{ .dark.amber }};
-  --link-color-hover:          {{ shade .dark.shades "amber" "400" }};
+  --link-color-hover:          {{ shade .dark.shades "amber" "300" }};
   --link-external-color:       {{ .dark.teal }};
-  --link-external-color-hover: {{ shade .dark.shades "teal" "400" }};
+  --link-external-color-hover: {{ shade .dark.shades "teal" "300" }};
   --link-unresolved-color:     {{ .dark.clay }};
   --link-unresolved-opacity:   0.8;
 
@@ -156,7 +156,7 @@ body.theme-dark {
   --tag-color:              {{ .dark.amber }};
   --tag-background:         rgba({{ hex2rgb .dark.amber }}, 0.1);
   --tag-border-color:       rgba({{ hex2rgb .dark.amber }}, 0.3);
-  --tag-color-hover:        {{ shade .dark.shades "amber" "400" }};
+  --tag-color-hover:        {{ shade .dark.shades "amber" "300" }};
   --tag-background-hover:   rgba({{ hex2rgb .dark.amber }}, 0.15);
   --tag-border-color-hover: rgba({{ hex2rgb .dark.amber }}, 0.5);
   --tag-border-width:       1px;
@@ -269,7 +269,7 @@ body.theme-light {
   --text-warning:            {{ .light.amber }};
   --text-success:            {{ .light.moss }};
   --text-accent:             {{ .light.amber }};
-  --text-accent-hover:       {{ shade .light.shades "amber" "600" }};
+  --text-accent-hover:       {{ shade .light.shades "amber" "700" }};
   --text-highlight-bg:       rgba({{ hex2rgb .light.amber }}, 0.2);
   --text-selection:          rgba({{ hex2rgb .light.amber }}, 0.15);
 
@@ -277,13 +277,13 @@ body.theme-light {
   --interactive-normal:       {{ .light.bg2 }};
   --interactive-hover:        {{ .light.bg3 }};
   --interactive-accent:       {{ .light.amber }};
-  --interactive-accent-hover: {{ shade .light.shades "amber" "600" }};
+  --interactive-accent-hover: {{ shade .light.shades "amber" "700" }};
   --interactive-success:      {{ .light.moss }};
 
   /* Accent */
   --color-accent:   {{ .light.amber }};
   --color-accent-1: {{ .light.amber }};
-  --color-accent-2: {{ shade .light.shades "amber" "600" }};
+  --color-accent-2: {{ shade .light.shades "amber" "700" }};
 
   /* Scrollbars */
   --scrollbar-bg:              transparent;
@@ -339,9 +339,9 @@ body.theme-light {
 
   /* Links */
   --link-color:                {{ .light.amber }};
-  --link-color-hover:          {{ shade .light.shades "amber" "600" }};
+  --link-color-hover:          {{ shade .light.shades "amber" "700" }};
   --link-external-color:       {{ .light.teal }};
-  --link-external-color-hover: {{ shade .light.shades "teal" "600" }};
+  --link-external-color-hover: {{ shade .light.shades "teal" "700" }};
   --link-unresolved-color:     {{ .light.clay }};
   --link-unresolved-opacity:   0.8;
 
@@ -376,7 +376,7 @@ body.theme-light {
   --tag-color:              {{ .light.amber }};
   --tag-background:         rgba({{ hex2rgb .light.amber }}, 0.1);
   --tag-border-color:       rgba({{ hex2rgb .light.amber }}, 0.3);
-  --tag-color-hover:        {{ shade .light.shades "amber" "600" }};
+  --tag-color-hover:        {{ shade .light.shades "amber" "700" }};
   --tag-background-hover:   rgba({{ hex2rgb .light.amber }}, 0.15);
   --tag-border-color-hover: rgba({{ hex2rgb .light.amber }}, 0.5);
   --tag-border-width:       1px;

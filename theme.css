@@ -9,15 +9,15 @@ body.theme-dark {
   --background-primary:               #100E0C;
   --background-primary-alt:           #1C1916;
   --background-secondary:             #1C1916;
-  --background-secondary-alt:         #262220;
+  --background-secondary-alt:         #26231F;
   --background-modifier-hover:        rgba(245,237,216, 0.04);
   --background-modifier-active-hover: rgba(245,237,216, 0.06);
   --background-modifier-border:       #322F2B;
   --background-modifier-border-focus: #403C38;
   --background-modifier-border-hover: #403C38;
-  --background-modifier-error:        rgba(198,55,42, 0.15);
-  --background-modifier-error-hover:  rgba(198,55,42, 0.25);
-  --background-modifier-success:      rgba(147,174,66, 0.15);
+  --background-modifier-error:        rgba(219,90,73, 0.15);
+  --background-modifier-error-hover:  rgba(219,90,73, 0.25);
+  --background-modifier-success:      rgba(158,166,81, 0.15);
   --background-modifier-message:      rgba(16,14,12, 0.9);
   --background-modifier-form-field:   rgba(0,0,0,0.15);
 
@@ -37,30 +37,30 @@ body.theme-dark {
   --h6-size: 13px;  --h6-weight: 600;
 
   /* Text */
-  --text-normal:             #79685A;
+  --text-normal:             #887768;
   --text-muted:              #A89A88;
-  --text-faint:              #79685A;
+  --text-faint:              #887768;
   --text-on-accent:          #100E0C;
   --text-on-accent-inverted: #F5EDD8;
-  --text-error:              #C6372A;
-  --text-warning:            #C69F2A;
-  --text-success:            #93AE42;
-  --text-accent:             #C69F2A;
-  --text-accent-hover:       #D5AE39;
-  --text-highlight-bg:       rgba(198,159,42, 0.2);
-  --text-selection:          rgba(198,159,42, 0.15);
+  --text-error:              #DB5A49;
+  --text-warning:            #D59C3A;
+  --text-success:            #9EA651;
+  --text-accent:             #D59C3A;
+  --text-accent-hover:       #E3B060;
+  --text-highlight-bg:       rgba(213,156,58, 0.2);
+  --text-selection:          rgba(213,156,58, 0.15);
 
   /* Interactive */
   --interactive-normal:       #1C1916;
-  --interactive-hover:        #262220;
-  --interactive-accent:       #C69F2A;
-  --interactive-accent-hover: #D5AE39;
-  --interactive-success:      #93AE42;
+  --interactive-hover:        #26231F;
+  --interactive-accent:       #D59C3A;
+  --interactive-accent-hover: #E3B060;
+  --interactive-success:      #9EA651;
 
   /* Accent */
-  --color-accent:   #C69F2A;
-  --color-accent-1: #C69F2A;
-  --color-accent-2: #D5AE39;
+  --color-accent:   #D59C3A;
+  --color-accent-1: #D59C3A;
+  --color-accent-2: #E3B060;
 
   /* Scrollbars */
   --scrollbar-bg:              transparent;
@@ -69,14 +69,14 @@ body.theme-dark {
 
   /* Window chrome */
   --titlebar-background:         #1C1916;
-  --titlebar-background-focused: #262220;
+  --titlebar-background-focused: #26231F;
   --ribbon-background:           #1C1916;
   --ribbon-background-collapsed: #1C1916;
-  --statusbar-background:        #262220;
+  --statusbar-background:        #26231F;
 
   /* Tabs */
   --tab-background-active:         #100E0C;
-  --tab-text-color:                #79685A;
+  --tab-text-color:                #887768;
   --tab-text-color-focused:        #A89A88;
   --tab-text-color-focused-active: #F5EDD8;
   --tab-text-color-active:         #A89A88;
@@ -87,93 +87,93 @@ body.theme-dark {
   --nav-item-color-hover:        #D8CEBC;
   --nav-item-color-active:       #F5EDD8;
   --nav-item-color-selected:     #F5EDD8;
-  --nav-item-color-highlighted:  #C69F2A;
+  --nav-item-color-highlighted:  #D59C3A;
   --nav-item-background-hover:   rgba(245,237,216, 0.04);
   --nav-item-background-active:  rgba(245,237,216, 0.06);
   --nav-item-background-selected: rgba(245,237,216, 0.06);
 
   /* Indentation guides */
   --indentation-guide-color:        #322F2B;
-  --indentation-guide-color-active: #584F45;
+  --indentation-guide-color-active: #6C6155;
 
   /* Accent palette - for use in global CSS rules */
   --flynt-tx:    #F5EDD8;
   --flynt-tx2:   #D8CEBC;
-  --flynt-tx5:   #584F45;
-  --flynt-amber: #C69F2A;
-  --flynt-delft: #427BAE;
-  --flynt-teal:  #48A8A0;
-  --flynt-moss:  #93AE42;
-  --flynt-rose:  #C03054;
+  --flynt-tx5:   #6C6155;
+  --flynt-amber: #D59C3A;
+  --flynt-delft: #5B9AC2;
+  --flynt-teal:  #50A69D;
+  --flynt-moss:  #9EA651;
+  --flynt-rose:  #CD6783;
 
   /* Headings */
   --h1-color: #F5EDD8;
   --h2-color: #D8CEBC;
   --h3-color: #A89A88;
-  --h4-color: #79685A;
-  --h5-color: #584F45;
-  --h6-color: #584F45;
+  --h4-color: #887768;
+  --h5-color: #6C6155;
+  --h6-color: #6C6155;
 
   /* Links */
-  --link-color:                #C69F2A;
-  --link-color-hover:          #D5AE39;
-  --link-external-color:       #48A8A0;
-  --link-external-color-hover: #57B7AF;
-  --link-unresolved-color:     #BA6836;
+  --link-color:                #D59C3A;
+  --link-color-hover:          #E3B060;
+  --link-external-color:       #50A69D;
+  --link-external-color-hover: #71BBB2;
+  --link-unresolved-color:     #D57F4D;
   --link-unresolved-opacity:   0.8;
 
   /* Inline formatting */
   --bold-color:          #A89A88;
-  --italic-color:        #584F45;
+  --italic-color:        #6C6155;
   --bold-italic-color:   #A89A88;
-  --strikethrough-color: #79685A;
+  --strikethrough-color: #887768;
 
   /* List markers */
-  --list-marker-color: #C69F2A;
+  --list-marker-color: #D59C3A;
 
   /* Blockquote */
   --blockquote-border-thickness: 2px;
-  --blockquote-border-color:     #C69F2A;
-  --blockquote-color:            #584F45;
-  --blockquote-background-color: rgba(198,159,42, 0.05);
+  --blockquote-border-color:     #D59C3A;
+  --blockquote-color:            #6C6155;
+  --blockquote-background-color: rgba(213,156,58, 0.05);
 
   /* Horizontal rule */
   --hr-color: #322F2B;
 
   /* Tables */
-  --table-border-color:            #262220;
+  --table-border-color:            #26231F;
   --table-header-background:       #1C1916;
-  --table-header-background-hover: #262220;
+  --table-header-background-hover: #26231F;
 
   /* Checklist */
-  --checklist-done-color:      #79685A;
+  --checklist-done-color:      #887768;
   --checklist-done-decoration: line-through;
 
   /* Tags */
-  --tag-color:              #C69F2A;
-  --tag-background:         rgba(198,159,42, 0.1);
-  --tag-border-color:       rgba(198,159,42, 0.3);
-  --tag-color-hover:        #D5AE39;
-  --tag-background-hover:   rgba(198,159,42, 0.15);
-  --tag-border-color-hover: rgba(198,159,42, 0.5);
+  --tag-color:              #D59C3A;
+  --tag-background:         rgba(213,156,58, 0.1);
+  --tag-border-color:       rgba(213,156,58, 0.3);
+  --tag-color-hover:        #E3B060;
+  --tag-background-hover:   rgba(213,156,58, 0.15);
+  --tag-border-color-hover: rgba(213,156,58, 0.5);
   --tag-border-width:       1px;
   --tag-padding-x:          0.5em;
   --tag-padding-y:          0.1em;
   --tag-radius:             4px;
 
   /* Graph */
-  --graph-node:            #79685A;
-  --graph-node-tag:        #C69F2A;
-  --graph-node-attachment: #427BAE;
-  --graph-node-unresolved: #584F45;
+  --graph-node:            #887768;
+  --graph-node-tag:        #D59C3A;
+  --graph-node-attachment: #5B9AC2;
+  --graph-node-unresolved: #6C6155;
   --graph-node-focused:    #D8CEBC;
   --graph-line:            #322F2B;
-  --graph-text:            #79685A;
+  --graph-text:            #887768;
 
   /* Canvas */
   --canvas-background: #100E0C;
-  --canvas-color:      #79685A;
-  --canvas-dot-pattern: #262220;
+  --canvas-color:      #887768;
+  --canvas-dot-pattern: #26231F;
 
   /* Modal / prompt */
   --modal-background:  #1C1916;
@@ -182,63 +182,63 @@ body.theme-dark {
   /* Code */
   --code-background:  #1C1916;
   --code-normal:      #F5EDD8;
-  --code-comment:     #584F45;
-  --code-function:    #C69F2A;
-  --code-important:   #BA6836;
-  --code-keyword:     #79685A;
-  --code-operator:    #C03054;
+  --code-comment:     #6C6155;
+  --code-function:    #D59C3A;
+  --code-important:   #D57F4D;
+  --code-keyword:     #887768;
+  --code-operator:    #CD6783;
   --code-property:    #A89A88;
   --code-punctuation: #F5EDD8;
-  --code-string:      #427BAE;
-  --code-tag:         #93AE42;
-  --code-value:       #48A8A0;
+  --code-string:      #5B9AC2;
+  --code-tag:         #9EA651;
+  --code-value:       #50A69D;
 }
 
 /* Callouts - dark */
 body.theme-dark .callout[data-callout="note"],
-body.theme-dark .callout[data-callout="info"] { --callout-color: rgb(66,123,174); }
+body.theme-dark .callout[data-callout="info"] { --callout-color: 91,154,194; }
 body.theme-dark .callout[data-callout="abstract"],
 body.theme-dark .callout[data-callout="summary"],
-body.theme-dark .callout[data-callout="tldr"] { --callout-color: rgb(72,168,160); }
+body.theme-dark .callout[data-callout="tldr"] { --callout-color: 80,166,157; }
 body.theme-dark .callout[data-callout="tip"],
-body.theme-dark .callout[data-callout="hint"] { --callout-color: rgb(96,168,72); }
+body.theme-dark .callout[data-callout="hint"] { --callout-color: 102,170,121; }
 body.theme-dark .callout[data-callout="success"],
 body.theme-dark .callout[data-callout="check"],
-body.theme-dark .callout[data-callout="done"] { --callout-color: rgb(147,174,66); }
+body.theme-dark .callout[data-callout="done"] { --callout-color: 158,166,81; }
 body.theme-dark .callout[data-callout="question"],
 body.theme-dark .callout[data-callout="help"],
-body.theme-dark .callout[data-callout="faq"] { --callout-color: rgb(198,159,42); }
+body.theme-dark .callout[data-callout="faq"] { --callout-color: 213,156,58; }
 body.theme-dark .callout[data-callout="warning"],
 body.theme-dark .callout[data-callout="caution"],
-body.theme-dark .callout[data-callout="attention"] { --callout-color: rgb(186,104,54); }
+body.theme-dark .callout[data-callout="attention"] { --callout-color: 213,127,77; }
 body.theme-dark .callout[data-callout="failure"],
 body.theme-dark .callout[data-callout="fail"],
-body.theme-dark .callout[data-callout="missing"] { --callout-color: rgb(198,55,42); }
+body.theme-dark .callout[data-callout="missing"] { --callout-color: 219,90,73; }
 body.theme-dark .callout[data-callout="danger"],
-body.theme-dark .callout[data-callout="error"] { --callout-color: rgb(192,48,84); }
-body.theme-dark .callout[data-callout="bug"] { --callout-color: rgb(198,55,42); }
-body.theme-dark .callout[data-callout="example"] { --callout-color: rgb(180,60,124); }
+body.theme-dark .callout[data-callout="error"] { --callout-color: 205,103,131; }
+body.theme-dark .callout[data-callout="bug"] { --callout-color: 219,90,73; }
+body.theme-dark .callout[data-callout="example"] { --callout-color: 184,116,171; }
 body.theme-dark .callout[data-callout="quote"],
-body.theme-dark .callout[data-callout="cite"] { --callout-color: rgb(121,104,90); }
+body.theme-dark .callout[data-callout="cite"] { --callout-color: 136,119,104; }
 
 /* ══════════════════════════════════════════════════════════ Light */
 body.theme-light {
   color-scheme: light;
 
   /* Backgrounds */
-  --background-primary:               #FFFCEF;
-  --background-primary-alt:           #F2EDDE;
-  --background-secondary:             #F2EDDE;
-  --background-secondary-alt:         #E5DFD0;
+  --background-primary:               #FAF6E9;
+  --background-primary-alt:           #EFEAD9;
+  --background-secondary:             #EFEAD9;
+  --background-secondary-alt:         #E2DCCB;
   --background-modifier-hover:        rgba(26,21,18, 0.04);
   --background-modifier-active-hover: rgba(26,21,18, 0.06);
-  --background-modifier-border:       #D5CFC0;
-  --background-modifier-border-focus: #C0B9AA;
-  --background-modifier-border-hover: #C0B9AA;
-  --background-modifier-error:        rgba(198,55,42, 0.12);
-  --background-modifier-error-hover:  rgba(198,55,42, 0.2);
-  --background-modifier-success:      rgba(147,174,66, 0.12);
-  --background-modifier-message:      rgba(242,237,222, 0.95);
+  --background-modifier-border:       #D2CCBC;
+  --background-modifier-border-focus: #BEB7A7;
+  --background-modifier-border-hover: #BEB7A7;
+  --background-modifier-error:        rgba(167,40,27, 0.12);
+  --background-modifier-error-hover:  rgba(167,40,27, 0.2);
+  --background-modifier-success:      rgba(99,105,18, 0.12);
+  --background-modifier-message:      rgba(239,234,217, 0.95);
   --background-modifier-form-field:   rgba(0,0,0,0.04);
 
   /* Typography */
@@ -257,30 +257,30 @@ body.theme-light {
   --h6-size: 13px;  --h6-weight: 600;
 
   /* Text */
-  --text-normal:             #8E806F;
+  --text-normal:             #7F705F;
   --text-muted:              #6A5C4C;
-  --text-faint:              #8E806F;
-  --text-on-accent:          #FFFCEF;
+  --text-faint:              #7F705F;
+  --text-on-accent:          #FAF6E9;
   --text-on-accent-inverted: #1A1512;
-  --text-error:              #C6372A;
-  --text-warning:            #C69F2A;
-  --text-success:            #93AE42;
-  --text-accent:             #C69F2A;
-  --text-accent-hover:       #B18E25;
-  --text-highlight-bg:       rgba(198,159,42, 0.2);
-  --text-selection:          rgba(198,159,42, 0.15);
+  --text-error:              #A7281B;
+  --text-warning:            #8B5F05;
+  --text-success:            #636912;
+  --text-accent:             #8B5F05;
+  --text-accent-hover:       #6C4903;
+  --text-highlight-bg:       rgba(139,95,5, 0.2);
+  --text-selection:          rgba(139,95,5, 0.15);
 
   /* Interactive */
-  --interactive-normal:       #F2EDDE;
-  --interactive-hover:        #E5DFD0;
-  --interactive-accent:       #C69F2A;
-  --interactive-accent-hover: #B18E25;
-  --interactive-success:      #93AE42;
+  --interactive-normal:       #EFEAD9;
+  --interactive-hover:        #E2DCCB;
+  --interactive-accent:       #8B5F05;
+  --interactive-accent-hover: #6C4903;
+  --interactive-success:      #636912;
 
   /* Accent */
-  --color-accent:   #C69F2A;
-  --color-accent-1: #C69F2A;
-  --color-accent-2: #B18E25;
+  --color-accent:   #8B5F05;
+  --color-accent-1: #8B5F05;
+  --color-accent-2: #6C4903;
 
   /* Scrollbars */
   --scrollbar-bg:              transparent;
@@ -288,158 +288,158 @@ body.theme-light {
   --scrollbar-active-thumb-bg: rgba(26,21,18, 0.2);
 
   /* Window chrome */
-  --titlebar-background:         #F2EDDE;
-  --titlebar-background-focused: #E5DFD0;
-  --ribbon-background:           #F2EDDE;
-  --ribbon-background-collapsed: #F2EDDE;
-  --statusbar-background:        #E5DFD0;
+  --titlebar-background:         #EFEAD9;
+  --titlebar-background-focused: #E2DCCB;
+  --ribbon-background:           #EFEAD9;
+  --ribbon-background-collapsed: #EFEAD9;
+  --statusbar-background:        #E2DCCB;
 
   /* Tabs */
-  --tab-background-active:         #FFFCEF;
-  --tab-text-color:                #8E806F;
+  --tab-background-active:         #FAF6E9;
+  --tab-text-color:                #7F705F;
   --tab-text-color-focused:        #6A5C4C;
   --tab-text-color-focused-active: #1A1512;
   --tab-text-color-active:         #6A5C4C;
-  --tab-outline-color:             #D5CFC0;
+  --tab-outline-color:             #D2CCBC;
 
   /* Sidebar / nav */
   --nav-item-color:              #6A5C4C;
   --nav-item-color-hover:        #3D3228;
   --nav-item-color-active:       #1A1512;
   --nav-item-color-selected:     #1A1512;
-  --nav-item-color-highlighted:  #C69F2A;
+  --nav-item-color-highlighted:  #8B5F05;
   --nav-item-background-hover:   rgba(26,21,18, 0.04);
   --nav-item-background-active:  rgba(26,21,18, 0.06);
   --nav-item-background-selected: rgba(26,21,18, 0.06);
 
   /* Indentation guides */
-  --indentation-guide-color:        #D5CFC0;
-  --indentation-guide-color-active: #B2A899;
+  --indentation-guide-color:        #D2CCBC;
+  --indentation-guide-color-active: #948877;
 
   /* Accent palette - for use in global CSS rules */
   --flynt-tx:    #1A1512;
   --flynt-tx2:   #3D3228;
-  --flynt-tx5:   #B2A899;
-  --flynt-amber: #C69F2A;
-  --flynt-delft: #427BAE;
-  --flynt-teal:  #48A8A0;
-  --flynt-moss:  #93AE42;
-  --flynt-rose:  #C03054;
+  --flynt-tx5:   #948877;
+  --flynt-amber: #8B5F05;
+  --flynt-delft: #236489;
+  --flynt-teal:  #056C65;
+  --flynt-moss:  #636912;
+  --flynt-rose:  #983555;
 
   /* Headings */
   --h1-color: #1A1512;
   --h2-color: #3D3228;
   --h3-color: #6A5C4C;
-  --h4-color: #8E806F;
-  --h5-color: #B2A899;
-  --h6-color: #B2A899;
+  --h4-color: #7F705F;
+  --h5-color: #948877;
+  --h6-color: #948877;
 
   /* Links */
-  --link-color:                #C69F2A;
-  --link-color-hover:          #B18E25;
-  --link-external-color:       #48A8A0;
-  --link-external-color-hover: #40968F;
-  --link-unresolved-color:     #BA6836;
+  --link-color:                #8B5F05;
+  --link-color-hover:          #6C4903;
+  --link-external-color:       #056C65;
+  --link-external-color-hover: #00544E;
+  --link-unresolved-color:     #9D4C14;
   --link-unresolved-opacity:   0.8;
 
   /* Inline formatting */
   --bold-color:          #6A5C4C;
-  --italic-color:        #B2A899;
+  --italic-color:        #948877;
   --bold-italic-color:   #6A5C4C;
-  --strikethrough-color: #8E806F;
+  --strikethrough-color: #7F705F;
 
   /* List markers */
-  --list-marker-color: #C69F2A;
+  --list-marker-color: #8B5F05;
 
   /* Blockquote */
   --blockquote-border-thickness: 2px;
-  --blockquote-border-color:     #C69F2A;
-  --blockquote-color:            #B2A899;
-  --blockquote-background-color: rgba(198,159,42, 0.05);
+  --blockquote-border-color:     #8B5F05;
+  --blockquote-color:            #948877;
+  --blockquote-background-color: rgba(139,95,5, 0.05);
 
   /* Horizontal rule */
-  --hr-color: #D5CFC0;
+  --hr-color: #D2CCBC;
 
   /* Tables */
-  --table-border-color:            #E5DFD0;
-  --table-header-background:       #F2EDDE;
-  --table-header-background-hover: #E5DFD0;
+  --table-border-color:            #E2DCCB;
+  --table-header-background:       #EFEAD9;
+  --table-header-background-hover: #E2DCCB;
 
   /* Checklist */
-  --checklist-done-color:      #8E806F;
+  --checklist-done-color:      #7F705F;
   --checklist-done-decoration: line-through;
 
   /* Tags */
-  --tag-color:              #C69F2A;
-  --tag-background:         rgba(198,159,42, 0.1);
-  --tag-border-color:       rgba(198,159,42, 0.3);
-  --tag-color-hover:        #B18E25;
-  --tag-background-hover:   rgba(198,159,42, 0.15);
-  --tag-border-color-hover: rgba(198,159,42, 0.5);
+  --tag-color:              #8B5F05;
+  --tag-background:         rgba(139,95,5, 0.1);
+  --tag-border-color:       rgba(139,95,5, 0.3);
+  --tag-color-hover:        #6C4903;
+  --tag-background-hover:   rgba(139,95,5, 0.15);
+  --tag-border-color-hover: rgba(139,95,5, 0.5);
   --tag-border-width:       1px;
   --tag-padding-x:          0.5em;
   --tag-padding-y:          0.1em;
   --tag-radius:             4px;
 
   /* Graph */
-  --graph-node:            #8E806F;
-  --graph-node-tag:        #C69F2A;
-  --graph-node-attachment: #427BAE;
-  --graph-node-unresolved: #B2A899;
+  --graph-node:            #7F705F;
+  --graph-node-tag:        #8B5F05;
+  --graph-node-attachment: #236489;
+  --graph-node-unresolved: #948877;
   --graph-node-focused:    #3D3228;
-  --graph-line:            #D5CFC0;
-  --graph-text:            #8E806F;
+  --graph-line:            #D2CCBC;
+  --graph-text:            #7F705F;
 
   /* Canvas */
-  --canvas-background:  #FFFCEF;
-  --canvas-color:       #8E806F;
-  --canvas-dot-pattern: #E5DFD0;
+  --canvas-background:  #FAF6E9;
+  --canvas-color:       #7F705F;
+  --canvas-dot-pattern: #E2DCCB;
 
   /* Modal / prompt */
-  --modal-background:  #F2EDDE;
-  --prompt-background: #F2EDDE;
+  --modal-background:  #EFEAD9;
+  --prompt-background: #EFEAD9;
 
   /* Code */
-  --code-background:  #F2EDDE;
+  --code-background:  #EFEAD9;
   --code-normal:      #1A1512;
-  --code-comment:     #B2A899;
-  --code-function:    #C69F2A;
-  --code-important:   #BA6836;
-  --code-keyword:     #8E806F;
-  --code-operator:    #C03054;
+  --code-comment:     #948877;
+  --code-function:    #8B5F05;
+  --code-important:   #9D4C14;
+  --code-keyword:     #7F705F;
+  --code-operator:    #983555;
   --code-property:    #6A5C4C;
   --code-punctuation: #1A1512;
-  --code-string:      #427BAE;
-  --code-tag:         #93AE42;
-  --code-value:       #48A8A0;
+  --code-string:      #236489;
+  --code-tag:         #636912;
+  --code-value:       #056C65;
 }
 
 /* Callouts - light */
 body.theme-light .callout[data-callout="note"],
-body.theme-light .callout[data-callout="info"] { --callout-color: rgb(66,123,174); }
+body.theme-light .callout[data-callout="info"] { --callout-color: 35,100,137; }
 body.theme-light .callout[data-callout="abstract"],
 body.theme-light .callout[data-callout="summary"],
-body.theme-light .callout[data-callout="tldr"] { --callout-color: rgb(72,168,160); }
+body.theme-light .callout[data-callout="tldr"] { --callout-color: 5,108,101; }
 body.theme-light .callout[data-callout="tip"],
-body.theme-light .callout[data-callout="hint"] { --callout-color: rgb(96,168,72); }
+body.theme-light .callout[data-callout="hint"] { --callout-color: 44,112,67; }
 body.theme-light .callout[data-callout="success"],
 body.theme-light .callout[data-callout="check"],
-body.theme-light .callout[data-callout="done"] { --callout-color: rgb(147,174,66); }
+body.theme-light .callout[data-callout="done"] { --callout-color: 99,105,18; }
 body.theme-light .callout[data-callout="question"],
 body.theme-light .callout[data-callout="help"],
-body.theme-light .callout[data-callout="faq"] { --callout-color: rgb(198,159,42); }
+body.theme-light .callout[data-callout="faq"] { --callout-color: 139,95,5; }
 body.theme-light .callout[data-callout="warning"],
 body.theme-light .callout[data-callout="caution"],
-body.theme-light .callout[data-callout="attention"] { --callout-color: rgb(186,104,54); }
+body.theme-light .callout[data-callout="attention"] { --callout-color: 157,76,20; }
 body.theme-light .callout[data-callout="failure"],
 body.theme-light .callout[data-callout="fail"],
-body.theme-light .callout[data-callout="missing"] { --callout-color: rgb(198,55,42); }
+body.theme-light .callout[data-callout="missing"] { --callout-color: 167,40,27; }
 body.theme-light .callout[data-callout="danger"],
-body.theme-light .callout[data-callout="error"] { --callout-color: rgb(192,48,84); }
-body.theme-light .callout[data-callout="bug"] { --callout-color: rgb(198,55,42); }
-body.theme-light .callout[data-callout="example"] { --callout-color: rgb(180,60,124); }
+body.theme-light .callout[data-callout="error"] { --callout-color: 152,53,85; }
+body.theme-light .callout[data-callout="bug"] { --callout-color: 167,40,27; }
+body.theme-light .callout[data-callout="example"] { --callout-color: 128,63,117; }
 body.theme-light .callout[data-callout="quote"],
-body.theme-light .callout[data-callout="cite"] { --callout-color: rgb(142,128,111); }
+body.theme-light .callout[data-callout="cite"] { --callout-color: 127,112,95; }
 
 /* ══════════════════════════════════════════════════════════ Global rules */
 
