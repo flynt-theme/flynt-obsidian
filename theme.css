@@ -263,24 +263,24 @@ body.theme-light {
   --text-on-accent:          #FAF6E9;
   --text-on-accent-inverted: #1A1512;
   --text-error:              #A7281B;
-  --text-warning:            #8B5F05;
+  --text-warning:            #8E6105;
   --text-success:            #636912;
-  --text-accent:             #8B5F05;
-  --text-accent-hover:       #6C4903;
-  --text-highlight-bg:       rgba(139,95,5, 0.2);
-  --text-selection:          rgba(139,95,5, 0.15);
+  --text-accent:             #8E6105;
+  --text-accent-hover:       #6F4B01;
+  --text-highlight-bg:       rgba(142,97,5, 0.2);
+  --text-selection:          rgba(142,97,5, 0.15);
 
   /* Interactive */
   --interactive-normal:       #EFEAD9;
   --interactive-hover:        #E2DCCB;
-  --interactive-accent:       #8B5F05;
-  --interactive-accent-hover: #6C4903;
+  --interactive-accent:       #8E6105;
+  --interactive-accent-hover: #6F4B01;
   --interactive-success:      #636912;
 
   /* Accent */
-  --color-accent:   #8B5F05;
-  --color-accent-1: #8B5F05;
-  --color-accent-2: #6C4903;
+  --color-accent:   #8E6105;
+  --color-accent-1: #8E6105;
+  --color-accent-2: #6F4B01;
 
   /* Scrollbars */
   --scrollbar-bg:              transparent;
@@ -307,7 +307,7 @@ body.theme-light {
   --nav-item-color-hover:        #3D3228;
   --nav-item-color-active:       #1A1512;
   --nav-item-color-selected:     #1A1512;
-  --nav-item-color-highlighted:  #8B5F05;
+  --nav-item-color-highlighted:  #8E6105;
   --nav-item-background-hover:   rgba(26,21,18, 0.04);
   --nav-item-background-active:  rgba(26,21,18, 0.06);
   --nav-item-background-selected: rgba(26,21,18, 0.06);
@@ -320,7 +320,7 @@ body.theme-light {
   --flynt-tx:    #1A1512;
   --flynt-tx2:   #3D3228;
   --flynt-tx5:   #948877;
-  --flynt-amber: #8B5F05;
+  --flynt-amber: #8E6105;
   --flynt-delft: #236489;
   --flynt-teal:  #056C65;
   --flynt-moss:  #636912;
@@ -335,8 +335,8 @@ body.theme-light {
   --h6-color: #948877;
 
   /* Links */
-  --link-color:                #8B5F05;
-  --link-color-hover:          #6C4903;
+  --link-color:                #8E6105;
+  --link-color-hover:          #6F4B01;
   --link-external-color:       #056C65;
   --link-external-color-hover: #00544E;
   --link-unresolved-color:     #9D4C14;
@@ -349,13 +349,13 @@ body.theme-light {
   --strikethrough-color: #7F705F;
 
   /* List markers */
-  --list-marker-color: #8B5F05;
+  --list-marker-color: #8E6105;
 
   /* Blockquote */
   --blockquote-border-thickness: 2px;
-  --blockquote-border-color:     #8B5F05;
+  --blockquote-border-color:     #8E6105;
   --blockquote-color:            #948877;
-  --blockquote-background-color: rgba(139,95,5, 0.05);
+  --blockquote-background-color: rgba(142,97,5, 0.05);
 
   /* Horizontal rule */
   --hr-color: #D2CCBC;
@@ -370,12 +370,12 @@ body.theme-light {
   --checklist-done-decoration: line-through;
 
   /* Tags */
-  --tag-color:              #8B5F05;
-  --tag-background:         rgba(139,95,5, 0.1);
-  --tag-border-color:       rgba(139,95,5, 0.3);
-  --tag-color-hover:        #6C4903;
-  --tag-background-hover:   rgba(139,95,5, 0.15);
-  --tag-border-color-hover: rgba(139,95,5, 0.5);
+  --tag-color:              #8E6105;
+  --tag-background:         rgba(142,97,5, 0.1);
+  --tag-border-color:       rgba(142,97,5, 0.3);
+  --tag-color-hover:        #6F4B01;
+  --tag-background-hover:   rgba(142,97,5, 0.15);
+  --tag-border-color-hover: rgba(142,97,5, 0.5);
   --tag-border-width:       1px;
   --tag-padding-x:          0.5em;
   --tag-padding-y:          0.1em;
@@ -383,7 +383,7 @@ body.theme-light {
 
   /* Graph */
   --graph-node:            #7F705F;
-  --graph-node-tag:        #8B5F05;
+  --graph-node-tag:        #8E6105;
   --graph-node-attachment: #236489;
   --graph-node-unresolved: #948877;
   --graph-node-focused:    #3D3228;
@@ -403,7 +403,7 @@ body.theme-light {
   --code-background:  #EFEAD9;
   --code-normal:      #1A1512;
   --code-comment:     #948877;
-  --code-function:    #8B5F05;
+  --code-function:    #8E6105;
   --code-important:   #9D4C14;
   --code-keyword:     #7F705F;
   --code-operator:    #983555;
@@ -427,7 +427,7 @@ body.theme-light .callout[data-callout="check"],
 body.theme-light .callout[data-callout="done"] { --callout-color: 99,105,18; }
 body.theme-light .callout[data-callout="question"],
 body.theme-light .callout[data-callout="help"],
-body.theme-light .callout[data-callout="faq"] { --callout-color: 139,95,5; }
+body.theme-light .callout[data-callout="faq"] { --callout-color: 142,97,5; }
 body.theme-light .callout[data-callout="warning"],
 body.theme-light .callout[data-callout="caution"],
 body.theme-light .callout[data-callout="attention"] { --callout-color: 157,76,20; }
